@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Syntax and first properties</title>
+    <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="_q9mY4FTEKc4-CxrGQbpVezJ_ktffKd5va7aUruEZheKUaLLWX8buNGPaJ21wdvIfBCAbhulcGmTMrVjmq0ryA" />
+    <meta name="action-cable-url" content="/cable" />
+    <link rel="stylesheet" href="https://d17tlt8o5zszqz.cloudfront.net/assets/application-c62f291a4b908d58dad3fc0409007f73944a3d95068f23528693d25e7357bd90.css" media="all" data-turbolinks-track="reload" />
+    <link rel="stylesheet" href="https://d17tlt8o5zszqz.cloudfront.net/assets/asset_application-835c2f60ede9b12c2f000704cc77f64443f0a62e3f03d015e7d4d682451a4e53.css" media="all" data-turbolinks-track="reload" />
+    
+    <link rel="icon" type="image/png" href="https://d17tlt8o5zszqz.cloudfront.net/assets/favicon-6992de86619d53e0f0940a1b3b3a7c4911bcc37999a444d3cfcb6744ee4b0df1.png" />
+    <script src="https://d17tlt8o5zszqz.cloudfront.net/assets/application-755b999c7fc4df16bfb7814c7476d1e34b02eb78fbaee55c149644c6e7631323.js" data-turbolinks-track="reload" defer="defer"></script>
+  </head>
+  <body>
+    <div class="page-container" data-controller="push-state navigation--navbar" data-push-state-original-url="https://learn.lewagon.com/c/10778/b/9494">
+      <div class="flashes-container">
+</div>
+
+      <div class="navbar-wagon">
+  <!-- Logo -->
+  <div class="navbar-wagon-left">
+      <a class="d-flex align-items-center navbar-wagon-brand mr-3" href="/dashboard">
+        <img class="rounded logo" src="https://learn-imgproxy.glovebox.lewagon.engineering/y84ChCBzI1bEOJ4JGO0VJRuYE5scw-JY1yBAqjlJ9B4/s:70:70/plain/s3://wagon-rc3/s95bs1t80bhch37n6mnymunmfdqz" /><div><span>Le Wagon</span><span class="subtitle">UPSAT - Tunis</span></div>
+</a>
+    
+        <a class="navbar-wagon-item navbar-wagon-link " href="/batches/7199/teachers">
+  Teachers
+</a>
+        <a class="navbar-wagon-item navbar-wagon-link " href="/batches/7199/learners">
+  Classmates
+</a>
+  </div>
+
+  <!-- Right Navigation -->
+  <div class="navbar-wagon-right d-none d-sm-flex">
+
+      <div class="d-sm-flex align-items-center"
+           data-controller=" "
+           data-ticket-notifs-cable-batch-id="7199"
+           data-ticket-notifs-cable-user-id="181603"
+           data-wall-notifs-cable-batch-id="7199"
+           data-wall-notifs-cable-count="0"
+           data-wall-notifs-cable-current-user-id="181603"
+           data-wall-notifs-cable-notif-enabled="true">
+        <span class="mr-3 text-light cursor-pointer" data-wall-notifs-cable-target="bell" data-ticket-notifs-cable-target="bell" data-action="click->wall-notifs-cable#alertSettings click->ticket-notifs-cable#alertSettings"></span>
+
+
+            <a class="navbar-wagon-item navbar-wagon-link active" href="/c/10778">
+  Content
+</a>
+            <a class="navbar-wagon-item navbar-wagon-link " href="/classes/10778/forum">
+  Forum
+</a>
+
+
+      </div>
+
+        <div class="navigation-vertical-separator"></div>
+        <div class="dropdownable dropdown dropdown-hoverable mr-3">
+  <a class="d-flex align-items-center navbar-wagon-brand" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" href="#">
+                  <img class="avatar avatar-xs mx-2" data-controller="utilities--tooltips" data-title="Honoris" src="https://learn-imgproxy.glovebox.lewagon.engineering/9Da2rf-pBP1NZiIro0nae6twx7qMLGi8K7VW5OZcdRg/s:100:100/plain/s3://wagon-rc3/j96wbms5lxzvbcxcyje91nz6gibi" />
+            <span>Introduction to Web Development for Honoris</span>
+
+    <i class="fas fa-caret-down"></i>
+</a>  <div class="dropdown-menu navigation-dropdown dropdown-menu-right">
+                <div class="main-links">
+                <a class="navigation-dropdown-link active" href="/c/10778/b/9494">
+  Introduction to Web Development for Honoris
+</a>
+                <a class="navigation-dropdown-link " href="/c/10779/b/4975">
+  Data Literacy for Honoris 
+</a>
+            </div>
+
+  </div>
+</div>
+
+    
+
+
+    <!-- Avatar with dropdown menu -->
+    <div class="dropdownable dropdown  pr-0">
+  <a class="d-flex align-items-center navbar-wagon-brand" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" href="#">
+    <img class="rounded avatar-sm" id="navbar-wagon-menu" src="https://d17tlt8o5zszqz.cloudfront.net/assets/generic-avatar-03eb4eb739063872199e068fcf2ee8b6167f24271240f9e5cb919a18904f876b.png" />
+    
+</a>  <div class="dropdown-menu navigation-dropdown dropdown-menu-right">
+    
+        <div class="main-links">
+            <a class="dropdown-item" href="/profile/edit">
+              Edit profile
+</a>            <a class="dropdown-item" href="/terms_of_use">
+              Terms of use and privacy policy
+</a>          <a class="dropdown-item" rel="nofollow" data-method="delete" href="/users/sign_out">
+            <i class="fas fa-sign-out-alt mr-2"></i>Log out
+</a>        </div>
+
+  </div>
+</div>
+  </div>
+</div>
+        
+
+<div class="course-container spaced "
+     data-controller="students--enrollment-cable block-solution-sharing toggle-sidenav"
+     data-action="videoended->students--enrollment-cable#createVideoCompletion slidedeckended->students--enrollment-cable#createSlideDeckCompletion"
+     data-students--enrollment-cable-enrollment-id="403956"
+     data-students--enrollment-cable-block-id="9494">
+  
+<nav class="lessons-nav sidenav students__lessons-nav " id="sidenav-lessons" data-controller="sidenav lessons" data-target="toggle-sidenav.sidenav">
+    <a class="back-link-gray mt-4 mb-2 pl-3" href="/dashboard"><span><i class="fas fa-arrow-left"></i>Back to my courses</span></a>
+
+
+  <section data-lessons-target="lessonList"
+            data-current-account="le-wagon"
+            data-active-lesson-id="34483"
+            data-account-with-cname="true">
+      <!-- TODO(Eschults): remove this before merge -- handle with migration -->
+
+
+
+      <nav class="lesson-nav  "
+     data-lesson-id="34479"
+     data-current-account="le-wagon"
+     data-controller="collapsible"
+     data-sidenav-target="lesson"
+     data-block-solution-sharing-target="lesson"
+     data-klass-lesson-id="76764"
+     data-action="open->collapsible#toggleCollapse">
+  <div class="lesson-nav-item position-relative" data-controller="move-dropdown-menu ">
+      <small class="icon-container"
+             data-students--enrollment-cable-target="lessonDot"
+             data-lesson-id="76764">
+        <i class="fas fa-circle text-success"></i>
+      </small>
+
+    <span class="lesson-link text-overflow-ellipsis">Introduction</span>
+
+      <a class="absolute-link" href="/c/10778/b/9483"></a>
+
+      
+
+
+    <a class="toggle-chevron sidenav-action z-index-3" data-action="click-&gt;collapsible#toggleCollapse click-&gt;sidenav#storeLessonsOpen" data-turbolinks="false" data-lesson-id="34479" href="#">
+      <i class="fas fa-chevron-right" data-collapsible-target="icon" data-dragover-target="toggleChevronOnEnter" data-block-solution-sharing-target="arrow" data-klass-lesson-id="76764"></i>
+</a>  </div>
+
+    <nav class="lesson-nav-sub-items nav d-none"
+         data-controller="dropdown"
+         data-collapsible-target="content"
+         data-block-solution-sharing-target="subItems blocksHeader"
+         data-klass-lesson-id="76764"
+         data-dropdown-opened-toggle-button-class="fa-chevron-down"
+         data-dropdown-closed-toggle-button-class="fa-chevron-right">
+        <a class="nav-link sidenav-sublink   inactive" data-block-id="9483" href="/c/10778/b/9483">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Intro to web development
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9484" href="/c/10778/b/9484">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Installing developer tools
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9485" href="/c/10778/b/9485">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Create your first project
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9486" href="/c/10778/b/9486">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":thinking_face:" alt="🤔" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f914.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Developer tools quiz
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>    </nav>
+</nav>
+
+      <!-- TODO(Eschults): remove this before merge -- handle with migration -->
+
+
+
+      <nav class="lesson-nav  "
+     data-lesson-id="34481"
+     data-current-account="le-wagon"
+     data-controller="collapsible"
+     data-sidenav-target="lesson"
+     data-block-solution-sharing-target="lesson"
+     data-klass-lesson-id="76765"
+     data-action="open->collapsible#toggleCollapse">
+  <div class="lesson-nav-item position-relative" data-controller="move-dropdown-menu ">
+      <small class="icon-container"
+             data-students--enrollment-cable-target="lessonDot"
+             data-lesson-id="76765">
+        <i class="fas fa-circle text-success"></i>
+      </small>
+
+    <span class="lesson-link text-overflow-ellipsis">HTML Basics</span>
+
+      <a class="absolute-link" href="/c/10778/b/9488"></a>
+
+      
+
+
+    <a class="toggle-chevron sidenav-action z-index-3" data-action="click-&gt;collapsible#toggleCollapse click-&gt;sidenav#storeLessonsOpen" data-turbolinks="false" data-lesson-id="34481" href="#">
+      <i class="fas fa-chevron-right" data-collapsible-target="icon" data-dragover-target="toggleChevronOnEnter" data-block-solution-sharing-target="arrow" data-klass-lesson-id="76765"></i>
+</a>  </div>
+
+    <nav class="lesson-nav-sub-items nav d-none"
+         data-controller="dropdown"
+         data-collapsible-target="content"
+         data-block-solution-sharing-target="subItems blocksHeader"
+         data-klass-lesson-id="76765"
+         data-dropdown-opened-toggle-button-class="fa-chevron-down"
+         data-dropdown-closed-toggle-button-class="fa-chevron-right">
+        <a class="nav-link sidenav-sublink   inactive" data-block-id="9488" href="/c/10778/b/9488">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      1. Skeleton and head
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9489" href="/c/10778/b/9489">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      2. Body and common tags
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9490" href="/c/10778/b/9490">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      HTML summary
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9491" href="/c/10778/b/9491">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Code your profile
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9492" href="/c/10778/b/9492">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":thinking_face:" alt="🤔" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f914.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      HTML quiz
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9493" href="/c/10778/b/9493">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Extra - adding icons
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>    </nav>
+</nav>
+
+      <!-- TODO(Eschults): remove this before merge -- handle with migration -->
+
+
+
+      <nav class="lesson-nav active open "
+     data-lesson-id="34483"
+     data-current-account="le-wagon"
+     data-controller="collapsible"
+     data-sidenav-target="lesson"
+     data-block-solution-sharing-target="lesson"
+     data-klass-lesson-id="76766"
+     data-action="open->collapsible#toggleCollapse">
+  <div class="lesson-nav-item position-relative" data-controller="move-dropdown-menu ">
+      <small class="icon-container"
+             data-students--enrollment-cable-target="lessonDot"
+             data-lesson-id="76766">
+        <i class="fas fa-circle text-success"></i>
+      </small>
+
+    <span class="lesson-link text-overflow-ellipsis">CSS Basics</span>
+
+      <a class="absolute-link" href="/c/10778/b/9494"></a>
+
+      
+
+
+    <a class="toggle-chevron sidenav-action z-index-3" data-action="click-&gt;collapsible#toggleCollapse click-&gt;sidenav#storeLessonsOpen" data-turbolinks="false" data-lesson-id="34483" href="#">
+      <i class="fas fa-chevron-down" data-collapsible-target="icon" data-dragover-target="toggleChevronOnEnter" data-block-solution-sharing-target="arrow" data-klass-lesson-id="76766"></i>
+</a>  </div>
+
+    <nav class="lesson-nav-sub-items nav "
+         data-controller="dropdown"
+         data-collapsible-target="content"
+         data-block-solution-sharing-target="subItems blocksHeader"
+         data-klass-lesson-id="76766"
+         data-dropdown-opened-toggle-button-class="fa-chevron-down"
+         data-dropdown-closed-toggle-button-class="fa-chevron-right">
+        <a class="nav-link sidenav-sublink  active " data-block-id="9494" href="/c/10778/b/9494">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Syntax and first properties
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   " data-block-id="9495" href="/c/10778/b/9495">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      CSS summary
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   " data-block-id="9496" href="/c/10778/b/9496">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":thinking_face:" alt="🤔" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f914.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      CSS quiz
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>    </nav>
+</nav>
+
+      <!-- TODO(Eschults): remove this before merge -- handle with migration -->
+
+
+
+      <nav class="lesson-nav  "
+     data-lesson-id="34485"
+     data-current-account="le-wagon"
+     data-controller="collapsible"
+     data-sidenav-target="lesson"
+     data-block-solution-sharing-target="lesson"
+     data-klass-lesson-id="76767"
+     data-action="open->collapsible#toggleCollapse">
+  <div class="lesson-nav-item position-relative" data-controller="move-dropdown-menu ">
+      <small class="icon-container"
+             data-students--enrollment-cable-target="lessonDot"
+             data-lesson-id="76767">
+        <i class="fas fa-circle text-success"></i>
+      </small>
+
+    <span class="lesson-link text-overflow-ellipsis">Fonts and colors</span>
+
+      <a class="absolute-link" href="/c/10778/b/9497"></a>
+
+      
+
+
+    <a class="toggle-chevron sidenav-action z-index-3" data-action="click-&gt;collapsible#toggleCollapse click-&gt;sidenav#storeLessonsOpen" data-turbolinks="false" data-lesson-id="34485" href="#">
+      <i class="fas fa-chevron-right" data-collapsible-target="icon" data-dragover-target="toggleChevronOnEnter" data-block-solution-sharing-target="arrow" data-klass-lesson-id="76767"></i>
+</a>  </div>
+
+    <nav class="lesson-nav-sub-items nav d-none"
+         data-controller="dropdown"
+         data-collapsible-target="content"
+         data-block-solution-sharing-target="subItems blocksHeader"
+         data-klass-lesson-id="76767"
+         data-dropdown-opened-toggle-button-class="fa-chevron-down"
+         data-dropdown-closed-toggle-button-class="fa-chevron-right">
+        <a class="nav-link sidenav-sublink   inactive" data-block-id="9497" href="/c/10778/b/9497">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      1. Design fonts and colors
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9498" href="/c/10778/b/9498">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      2. How to use great colors
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9499" href="/c/10778/b/9499">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      3. How to use great fonts
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9500" href="/c/10778/b/9500">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Design your profile
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9501" href="/c/10778/b/9501">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":thinking_face:" alt="🤔" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f914.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Are you a designer yet?
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>    </nav>
+</nav>
+
+      <!-- TODO(Eschults): remove this before merge -- handle with migration -->
+
+
+
+      <nav class="lesson-nav  "
+     data-lesson-id="34487"
+     data-current-account="le-wagon"
+     data-controller="collapsible"
+     data-sidenav-target="lesson"
+     data-block-solution-sharing-target="lesson"
+     data-klass-lesson-id="76768"
+     data-action="open->collapsible#toggleCollapse">
+  <div class="lesson-nav-item position-relative" data-controller="move-dropdown-menu ">
+      <small class="icon-container"
+             data-students--enrollment-cable-target="lessonDot"
+             data-lesson-id="76768">
+        <i class="fas fa-circle text-success"></i>
+      </small>
+
+    <span class="lesson-link text-overflow-ellipsis">Id and class</span>
+
+      <a class="absolute-link" href="/c/10778/b/9502"></a>
+
+      
+
+
+    <a class="toggle-chevron sidenav-action z-index-3" data-action="click-&gt;collapsible#toggleCollapse click-&gt;sidenav#storeLessonsOpen" data-turbolinks="false" data-lesson-id="34487" href="#">
+      <i class="fas fa-chevron-right" data-collapsible-target="icon" data-dragover-target="toggleChevronOnEnter" data-block-solution-sharing-target="arrow" data-klass-lesson-id="76768"></i>
+</a>  </div>
+
+    <nav class="lesson-nav-sub-items nav d-none"
+         data-controller="dropdown"
+         data-collapsible-target="content"
+         data-block-solution-sharing-target="subItems blocksHeader"
+         data-klass-lesson-id="76768"
+         data-dropdown-opened-toggle-button-class="fa-chevron-down"
+         data-dropdown-closed-toggle-button-class="fa-chevron-right">
+        <a class="nav-link sidenav-sublink   inactive" data-block-id="9502" href="/c/10778/b/9502">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Advanced CSS selectors
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9503" href="/c/10778/b/9503">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      CSS selectors summary
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9504" href="/c/10778/b/9504">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":thinking_face:" alt="🤔" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f914.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      CSS selectors quiz
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>    </nav>
+</nav>
+
+      <!-- TODO(Eschults): remove this before merge -- handle with migration -->
+
+
+
+      <nav class="lesson-nav  "
+     data-lesson-id="34489"
+     data-current-account="le-wagon"
+     data-controller="collapsible"
+     data-sidenav-target="lesson"
+     data-block-solution-sharing-target="lesson"
+     data-klass-lesson-id="76769"
+     data-action="open->collapsible#toggleCollapse">
+  <div class="lesson-nav-item position-relative" data-controller="move-dropdown-menu ">
+      <small class="icon-container"
+             data-students--enrollment-cable-target="lessonDot"
+             data-lesson-id="76769">
+        <i class="fas fa-circle text-success"></i>
+      </small>
+
+    <span class="lesson-link text-overflow-ellipsis">Structuring with divs</span>
+
+      <a class="absolute-link" href="/c/10778/b/9505"></a>
+
+      
+
+
+    <a class="toggle-chevron sidenav-action z-index-3" data-action="click-&gt;collapsible#toggleCollapse click-&gt;sidenav#storeLessonsOpen" data-turbolinks="false" data-lesson-id="34489" href="#">
+      <i class="fas fa-chevron-right" data-collapsible-target="icon" data-dragover-target="toggleChevronOnEnter" data-block-solution-sharing-target="arrow" data-klass-lesson-id="76769"></i>
+</a>  </div>
+
+    <nav class="lesson-nav-sub-items nav d-none"
+         data-controller="dropdown"
+         data-collapsible-target="content"
+         data-block-solution-sharing-target="subItems blocksHeader"
+         data-klass-lesson-id="76769"
+         data-dropdown-opened-toggle-button-class="fa-chevron-down"
+         data-dropdown-closed-toggle-button-class="fa-chevron-right">
+        <a class="nav-link sidenav-sublink   inactive" data-block-id="9505" href="/c/10778/b/9505">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      1. What is a div?
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9506" href="/c/10778/b/9506">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      2. Div design techniques
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9507" href="/c/10778/b/9507">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Div summary
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9508" href="/c/10778/b/9508">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":thinking_face:" alt="🤔" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f914.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Div quiz
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>    </nav>
+</nav>
+
+      <!-- TODO(Eschults): remove this before merge -- handle with migration -->
+
+
+
+      <nav class="lesson-nav  "
+     data-lesson-id="34491"
+     data-current-account="le-wagon"
+     data-controller="collapsible"
+     data-sidenav-target="lesson"
+     data-block-solution-sharing-target="lesson"
+     data-klass-lesson-id="76770"
+     data-action="open->collapsible#toggleCollapse">
+  <div class="lesson-nav-item position-relative" data-controller="move-dropdown-menu ">
+      <small class="icon-container"
+             data-students--enrollment-cable-target="lessonDot"
+             data-lesson-id="76770">
+        <i class="fas fa-circle text-success"></i>
+      </small>
+
+    <span class="lesson-link text-overflow-ellipsis">Let&#39;s finish your profile</span>
+
+      <a class="absolute-link" href="/c/10778/b/9509"></a>
+
+      
+
+
+    <a class="toggle-chevron sidenav-action z-index-3" data-action="click-&gt;collapsible#toggleCollapse click-&gt;sidenav#storeLessonsOpen" data-turbolinks="false" data-lesson-id="34491" href="#">
+      <i class="fas fa-chevron-right" data-collapsible-target="icon" data-dragover-target="toggleChevronOnEnter" data-block-solution-sharing-target="arrow" data-klass-lesson-id="76770"></i>
+</a>  </div>
+
+    <nav class="lesson-nav-sub-items nav d-none"
+         data-controller="dropdown"
+         data-collapsible-target="content"
+         data-block-solution-sharing-target="subItems blocksHeader"
+         data-klass-lesson-id="76770"
+         data-dropdown-opened-toggle-button-class="fa-chevron-down"
+         data-dropdown-closed-toggle-button-class="fa-chevron-right">
+        <a class="nav-link sidenav-sublink   inactive" data-block-id="9509" href="/c/10778/b/9509">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Design your profile
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9510" href="/c/10778/b/9510">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Part-1: Profile div structure
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9511" href="/c/10778/b/9511">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Part 2: Profile finishing touches
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>    </nav>
+</nav>
+
+      <!-- TODO(Eschults): remove this before merge -- handle with migration -->
+
+
+
+      <nav class="lesson-nav  "
+     data-lesson-id="34493"
+     data-current-account="le-wagon"
+     data-controller="collapsible"
+     data-sidenav-target="lesson"
+     data-block-solution-sharing-target="lesson"
+     data-klass-lesson-id="76771"
+     data-action="open->collapsible#toggleCollapse">
+  <div class="lesson-nav-item position-relative" data-controller="move-dropdown-menu ">
+      <small class="icon-container"
+             data-students--enrollment-cable-target="lessonDot"
+             data-lesson-id="76771">
+        <i class="fas fa-circle text-success"></i>
+      </small>
+
+    <span class="lesson-link text-overflow-ellipsis">Responsive Design</span>
+
+      <a class="absolute-link" href="/c/10778/b/9512"></a>
+
+      
+
+
+    <a class="toggle-chevron sidenav-action z-index-3" data-action="click-&gt;collapsible#toggleCollapse click-&gt;sidenav#storeLessonsOpen" data-turbolinks="false" data-lesson-id="34493" href="#">
+      <i class="fas fa-chevron-right" data-collapsible-target="icon" data-dragover-target="toggleChevronOnEnter" data-block-solution-sharing-target="arrow" data-klass-lesson-id="76771"></i>
+</a>  </div>
+
+    <nav class="lesson-nav-sub-items nav d-none"
+         data-controller="dropdown"
+         data-collapsible-target="content"
+         data-block-solution-sharing-target="subItems blocksHeader"
+         data-klass-lesson-id="76771"
+         data-dropdown-opened-toggle-button-class="fa-chevron-down"
+         data-dropdown-closed-toggle-button-class="fa-chevron-right">
+        <a class="nav-link sidenav-sublink   inactive" data-block-id="9512" href="/c/10778/b/9512">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Media queries in CSS
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9513" href="/c/10778/b/9513">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":memo:" alt="📝" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4dd.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Build a responsive container
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9514" href="/c/10778/b/9514">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":thinking_face:" alt="🤔" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f914.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      What is Responsive Design?
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>    </nav>
+</nav>
+
+      <!-- TODO(Eschults): remove this before merge -- handle with migration -->
+
+
+
+      <nav class="lesson-nav  "
+     data-lesson-id="34495"
+     data-current-account="le-wagon"
+     data-controller="collapsible"
+     data-sidenav-target="lesson"
+     data-block-solution-sharing-target="lesson"
+     data-klass-lesson-id="76772"
+     data-action="open->collapsible#toggleCollapse">
+  <div class="lesson-nav-item position-relative" data-controller="move-dropdown-menu ">
+      <small class="icon-container"
+             data-students--enrollment-cable-target="lessonDot"
+             data-lesson-id="76772">
+        <i class="fas fa-circle text-gray-200"></i>
+      </small>
+
+    <span class="lesson-link text-overflow-ellipsis">Put your profile online</span>
+
+      <a class="absolute-link" href="/c/10778/b/9515"></a>
+
+      
+
+
+    <a class="toggle-chevron sidenav-action z-index-3" data-action="click-&gt;collapsible#toggleCollapse click-&gt;sidenav#storeLessonsOpen" data-turbolinks="false" data-lesson-id="34495" href="#">
+      <i class="fas fa-chevron-right" data-collapsible-target="icon" data-dragover-target="toggleChevronOnEnter" data-block-solution-sharing-target="arrow" data-klass-lesson-id="76772"></i>
+</a>  </div>
+
+    <nav class="lesson-nav-sub-items nav d-none"
+         data-controller="dropdown"
+         data-collapsible-target="content"
+         data-block-solution-sharing-target="subItems blocksHeader"
+         data-klass-lesson-id="76772"
+         data-dropdown-opened-toggle-button-class="fa-chevron-down"
+         data-dropdown-closed-toggle-button-class="fa-chevron-right">
+        <a class="nav-link sidenav-sublink   inactive" data-block-id="9515" href="/c/10778/b/9515">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":rocket:" alt="🚀" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f680.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      Submit your profile, finally!
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+  <g id="Icons-/-Close" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="square">
+    <g id="simple-remove" transform="translate(4.000000, 4.000000)" stroke="#111111" stroke-width="1">
+      <path d="M16,0 L0,16" id="Shape"></path>
+      <path d="M16,16 L0,0" id="Shape"></path>
+    </g>
+  </g>
+</svg>
+</div>
+          </div>
+</a>        <a class="nav-link sidenav-sublink   inactive" data-block-id="9516" href="/c/10778/b/9516">
+            <div class="lesson-nav-item w-100 justify-content-start">
+    <span class="block-emoji-icon">
+        <img draggable="false" title=":tv:" alt="📺" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4fa.svg" class="emoji" style="height: 1em; margin: 0px;">
+    </span>
+
+    <span class="nav-link-text ml-1 ">
+      How to publish your modifications
+    </span>
+    <div class="ml-auto">
+    </div>
+  </div>
+
+
+          <div class="d-flex align-items-center">
+                <div class="lesson-sub-nav-item-progress progress-success"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24px" height="24px" viewBox="0 0 24 24" version="1.1">
+    <g id="Icons-/-Check" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="check-2" transform="translate(3.000000, 6.000000)" stroke-width="2">
+            <polyline id="Shape" points="0 5.53846154 6.3 12 18 0" stroke="#32B796"></polyline>
+        </g>
+    </g>
+</svg>
+</div>
+          </div>
+</a>    </nav>
+</nav>
+
+  </section>
+
+
+  <div class="mt-5 ml-3">
+
+    
+  </div>
+
+</nav>
+
+
+  <!-- block -->
+  <main>
+    <div class="blocks-header">
+      <header class="white-block-header " data-target=toggle-sidenav.header>
+        <div class="flex-center">
+            <div data-action="click->toggle-sidenav#toggleSidenav" data-target="toggle-sidenav.icon" class="sidenav-toggle d-flex align-items-center justify-content-center mx-3">
+              <i class="mdi mdi-backburger"></i>
+            </div>
+            <a class="btn btn-nav-block" data-controller="utilities--tooltips" data-title="Extra - adding icons" href="/c/10778/b/9493">
+              <i class="fas fa-arrow-left"></i>
+</a>
+            <h2>Syntax and first properties</h2>
+        </div>
+
+        <div class="d-flex">
+          <div class="d-flex w-100 align-items-center">
+            
+            
+          </div>
+
+          <div class="d-flex mr-3">
+              <a class="btn btn-primary disabled " style="width: 114px" data-action="click-&gt;students--enrollment-cable#createCtaCompletion" data-target="students--enrollment-cable.markAsSeenBtn" href="">Done</a>
+
+          </div>
+
+            <a class="btn btn-nav-block" data-controller="utilities--tooltips" data-title="CSS summary" href="/c/10778/b/9495">
+              <i class="fas fa-arrow-right"></i>
+</a>        </div>
+      </header>
+    </div>
+    <div class="modal" id="variation_modal" tabindex="-1" role="dialog" aria-hidden="true" data-modal-form-target="modal">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content" data-controller="modal-form">
+      <div class="modal-header">
+  <h5 class="modal-title">Please inform the following:</h5>
+  <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+    <span aria-hidden="true">&times;</span>
+  </button>
+</div>
+
+<form data-type="html" data-action="ajax:success-&gt;modal-form#onPostSuccess ajax:error-&gt;modal-form#onPostError" class="simple_form new_challenge_variation_form" id="new_challenge_variation_form" action="/blocks/9494/blocks/all_variations" accept-charset="UTF-8" data-remote="true" method="post">
+  <div class="modal-body">
+    <div class="form-group string required challenge_variation_form_section_name mb-3"><label class="form-control-label string required" for="challenge_variation_form_section_name">Section name</label><input class="form-control string required" required="required" aria-required="true" type="text" name="challenge_variation_form[section_name]" id="challenge_variation_form_section_name" /></div>
+    <div class="form-group string required challenge_variation_form_first_variation_name mb-0"><label class="form-control-label string required" for="challenge_variation_form_first_variation_name">First variation name</label><input class="form-control string required" required="required" aria-required="true" type="text" name="challenge_variation_form[first_variation_name]" id="challenge_variation_form_first_variation_name" /></div>
+    <div class="form-group string optional challenge_variation_form_first_variation_description mb-3"><label class="form-control-label string optional" for="challenge_variation_form_first_variation_description">First variation description</label><input class="form-control string optional" type="text" name="challenge_variation_form[first_variation_description]" id="challenge_variation_form_first_variation_description" /></div>
+    <div class="form-group string required challenge_variation_form_second_variation_name mb-0"><label class="form-control-label string required" for="challenge_variation_form_second_variation_name">Second variation name</label><input class="form-control string required" required="required" aria-required="true" type="text" name="challenge_variation_form[second_variation_name]" id="challenge_variation_form_second_variation_name" /></div>
+    <div class="form-group string optional challenge_variation_form_second_variation_description mb-0"><label class="form-control-label string optional" for="challenge_variation_form_second_variation_description">Second variation description</label><input class="form-control string optional" type="text" name="challenge_variation_form[second_variation_description]" id="challenge_variation_form_second_variation_description" /></div>
+  </div>
+  <div class="modal-footer">
+    <input type="submit" name="commit" value="Add variation section" class="btn btn-primary" data-disable-with="Add variation section" />
+  </div>
+</form>
+    </div>
+  </div>
+</div>
+
+    <div class="video-wrapper">
+    <p><p>Learn basic CSS syntax and find out how to design colors and fonts with your first CSS properties.</p>
+</p>
+
+    <div class="player"
+         data-controller="plyr"
+         data-plyr-provider="vimeo"
+         data-plyr-embed-id="291942521"
+         data-plyr-portrait-value="false"
+         data-plyr-starts-at-value="0"></div>
+
+</div>
+
+  </main>
+</div>
+
+
+    </div>
+  </body>
+</html>
